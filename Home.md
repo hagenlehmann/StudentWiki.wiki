@@ -6,6 +6,6 @@ Per il momento noi abbiamo due page:
 
 [Kurt Lewin](https://github.com/hagenlehmann/StudentWiki/wiki/Kurt-Lewin)
 
-Dualismo Cartesiano
+[Dualismo Cartesiano] (https://github.com/hagenlehmann/StudentWiki/wiki/Dualismo-cartesiano)
 
 
