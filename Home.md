@@ -4,7 +4,7 @@ Questo e un Wiki per la scienza di formazione. Inserisci e modifica i contenuti 
 
 Per il momento noi abbiamo due page:
 
-Kurt Lewin
+[Kurt Lewin](https://github.com/hagenlehmann/StudentWiki/wiki/Kurt-Lewin)
 
 Dualismo Cartesiano
 
