@@ -1,0 +1,2 @@
+
+Il dualismo fu introdotto nella storia della filosofia moderna da Cartesio, ma effettivamente è un concetto molto più antico, esso compare infatti già nelle opere di Platone. Il problema mente-corpo come viene considerato oggi, viene però ricondotto alla formulazione di Cartesio. 
