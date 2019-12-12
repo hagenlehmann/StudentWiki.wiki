@@ -8,4 +8,4 @@ Per il momento noi abbiamo due page:
 
 [Dualismo Cartesiano](https://github.com/hagenlehmann/StudentWiki/wiki/Dualismo-cartesiano)
 
-
+[Micro Learning](https://github.com/hagenlehmann/StudentWiki/wiki/Micro-learning)
