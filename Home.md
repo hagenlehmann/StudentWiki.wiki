@@ -11,3 +11,5 @@ Per il momento noi abbiamo due page:
 [Micro Learning](https://github.com/hagenlehmann/StudentWiki/wiki/Micro-learning)
 
 [William Perry](https://github.com/hagenlehmann/StudentWiki/wiki/William-Perry)
+
+[I tre livelli di conoscenza di William Perry](https://github.com/hagenlehmann/StudentWiki/wiki/I-tre-livelli-di-conoscenza-di-William-Perry)
